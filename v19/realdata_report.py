@@ -1,0 +1,148 @@
+"""v19: full real-data reporting of CULPRIT from the stored runs (read-only).
+
+For every real dataset and window (the files behind Table 3 of the paper) it reports, over single-root windows:
+n, coverage with its exact (Clopper-Pearson) 95% interval, empty share, singleton share and how often a singleton is
+right, the share of sets with at least half of the units, the mean non-empty size, the number of calibration windows
+n_cal (and stage-1 reference windows), the flag rate on normal check windows, and support-rule statistics: the share
+of windows in which some signal is masked and the share in which a signal of the culprit unit is masked.
+
+Usage: python3 -I realdata_report.py RESULTS_DIR CODE_DIR OUT.json OUT_ROWS.tex
+"""
+import json
+import os
+import sys
+
+import numpy as np
+from scipy.stats import beta
+
+RES, CODE, OUT, ROWS = sys.argv[1:5]
+LS = (10, 30, 60)
+
+
+def cp(k, n, a=0.05):
+    lo = 0.0 if k == 0 else beta.ppf(a / 2, k, n - k + 1)
+    hi = 1.0 if k == n else beta.ppf(1 - a / 2, k + 1, n - k)
+    return float(lo), float(hi)
+
+
+def load(p):
+    return json.load(open(os.path.join(RES, p)))
+
+
+# unit membership of signals, for the masking statistics
+sys.path.insert(0, os.path.join(CODE, "itrust"))
+sys.path.insert(0, os.path.join(CODE, "hai"))
+from swat_spec import STAGES  # noqa: E402
+from wadi_spec import unit_of as wadi_unit  # noqa: E402
+from hai_spec import COMPONENTS as HAI_COMP  # noqa: E402
+
+HAI_UNITS = {"P1-main": ["P1-PC", "P1-LC", "P1-FC", "P1-other"], "P1-heat": ["P1-TC"], "P2-rotor": ["P2-SC", "P2-TC"],
+             "P3": ["P3-LC"], "P4-STM": ["P4-STM"], "P4-HTM": ["P4-HTM"], "P4-grid": ["P4-grid"]}
+hai_unit = {p: u for u, lps in HAI_UNITS.items() for lp in lps for p in HAI_COMP[lp]}
+swat_unit = {p: s for s, ps in STAGES.items() for p in ps}
+
+
+def unit_fn(ds):
+    if ds == "hai":
+        return lambda p: hai_unit.get(p)
+    if ds == "swat":
+        return lambda p: swat_unit.get(p)
+    if ds == "wadi":
+        def f(p):
+            try:
+                return wadi_unit(p)
+            except KeyError:
+                return None
+        return f
+    return lambda p: p.split("_")[0].replace("-db", "")
+
+
+FILES = {"hai": "hai2007_L%d_unit_v9.json", "swat": "swat/swat_L%d_v9.json", "wadi": "wadi/wadi_L%d_v9.json",
+         "re1ob": "rcaeval/re1ob_L%d.json"}
+NUNITS = {"hai": 7, "swat": 6, "wadi": 6, "re1ob": 12}
+
+
+def summarize(cov, size, nunits, extra=None):
+    cov, size = np.asarray(cov, bool), np.asarray(size, int)
+    n, k = len(cov), int(cov.sum())
+    single = size == 1
+    out = dict(n=n, k=k, cov=k / n, ci=cp(k, n), empty=float((size == 0).mean()), single=float(single.mean()),
+               single_right=float(cov[single].mean()) if single.any() else None, n_single=int(single.sum()),
+               half=float((size >= nunits / 2).mean()), full=float((size == nunits).mean()),
+               size=float(size[size > 0].mean()) if (size > 0).any() else None,
+               size_hist={int(s): int((size == s).sum()) for s in sorted(set(size.tolist()))})
+    if extra:
+        out.update(extra)
+    return out
+
+
+res = {}
+for ds, pat in FILES.items():
+    uf = unit_fn(ds)
+    res[ds] = {}
+    pooled_cov, pooled_size = [], []
+    for L in LS:
+        x = load(pat % L)
+        recs = [r for r in x["by_attack"] if r.get("n_roots") == 1]
+        cov = [r["ctrls"][0] in r["C"] for r in recs]
+        size = [len(r["C"]) for r in recs]
+        any_mask = [bool(r.get("masked")) for r in recs]
+        culprit_mask = [any(uf(p) == r["ctrls"][0] for p in r.get("masked", [])) for r in recs]
+        unknown = sorted({p for r in recs for p in r.get("masked", []) if uf(p) is None})
+        extra = dict(n_cal=x.get("n_cal"), n_ref=x.get("n_ref"),
+                     flag=x["normal_test_windows"]["reject_empty_rate"], n_check=x["normal_test_windows"]["n"],
+                     masked_any=float(np.mean(any_mask)), masked_culprit=float(np.mean(culprit_mask)),
+                     unmapped=unknown)
+        if ds == "re1ob":
+            faults = sorted({r["fault"] for r in recs})
+            extra["by_fault"] = {f: float(np.mean([c for c, r in zip(cov, recs) if r["fault"] == f])) for f in faults}
+        res[ds][L] = summarize(cov, size, NUNITS[ds], extra)
+        pooled_cov += cov
+        pooled_size += size
+    res[ds]["pooled"] = summarize(pooled_cov, pooled_size, NUNITS[ds])
+
+# PetShop: one window per issue
+pe = load("petshop_eval_v9.json")["per_incident"]
+cov = [r["CULPRIT|cov"] for r in pe]
+size = [r["CULPRIT|size"] for r in pe]
+nunits = int(np.median([r["n_comp"] for r in pe]))
+res["petshop"] = {"all": summarize(cov, size, nunits)}
+
+json.dump(res, open(OUT, "w"), indent=1)
+
+NAMES = {"hai": "HAI 20.07", "swat": "SWaT", "wadi": "WADI", "re1ob": "RE1-OB", "petshop": "PetShop"}
+
+
+def f2(v):
+    return "--" if v is None else ("%.2f" % v).lstrip("0").replace("-.", "-.") if v < 1 else "1.00"
+
+
+lines = ["% generated by v19/realdata_report.py"]
+for ds in ("hai", "swat", "wadi", "re1ob", "petshop"):
+    keys = ("all",) if ds == "petshop" else LS
+    for i, L in enumerate(keys):
+        s = res[ds][L]
+        name = NAMES[ds] if i == 0 else ""
+        win = "--" if L == "all" else "%d\\,s" % L
+        lines.append("%s & %s & %d & %s & [%s, %s] & %s & %s & %s & %s & %s & %s & %s & %s & %s \\\\" % (
+            name, win, s["n"], f2(s["cov"]), f2(s["ci"][0]), f2(s["ci"][1]), f2(s["empty"]), f2(s["single"]),
+            f2(s["single_right"]), f2(s["half"]), "--" if s["size"] is None else "%.1f" % s["size"],
+            "--" if s.get("n_cal") is None else "%d" % s["n_cal"],
+            "--" if s.get("flag") is None else f2(s["flag"]),
+            "--" if s.get("masked_any") is None else f2(s["masked_any"]),
+            "--" if s.get("masked_culprit") is None else f2(s["masked_culprit"])))
+    if ds != "petshop":
+        lines.append("\\addlinespace[1pt]")
+open(ROWS, "w").write("\n".join(lines) + "\n")
+
+for ds in res:
+    for L, s in res[ds].items():
+        print("%-7s %-6s n=%3d cov %.3f [%.2f,%.2f] empty %.2f single %.2f right %s half %.2f |C| %s ncal %s flag %s "
+              "mask_any %s mask_culprit %s %s" % (
+                  ds, L, s["n"], s["cov"], s["ci"][0], s["ci"][1], s["empty"], s["single"],
+                  "%.2f" % s["single_right"] if s["single_right"] is not None else "-", s["half"],
+                  "%.1f" % s["size"] if s["size"] else "-", s.get("n_cal"), s.get("flag"),
+                  "%.2f" % s["masked_any"] if "masked_any" in s else "-",
+                  "%.2f" % s["masked_culprit"] if "masked_culprit" in s else "-",
+                  s.get("by_fault", "")))
+print("wrote", OUT, ROWS)

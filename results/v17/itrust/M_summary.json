@@ -1,0 +1,56 @@
+{
+ "swat_L10_M": {
+  "n": 34,
+  "M_within": 0.706,
+  "M_power": 0.368,
+  "cov": 0.704,
+  "n_multi": 7,
+  "multi_M_within": 5,
+  "multi_pair_cov": 0.7142857142857143
+ },
+ "swat_L30_M": {
+  "n": 34,
+  "M_within": 0.912,
+  "M_power": 0.338,
+  "cov": 0.889,
+  "n_multi": 7,
+  "multi_M_within": 6,
+  "multi_pair_cov": 0.8571428571428571
+ },
+ "swat_L60_M": {
+  "n": 34,
+  "M_within": 0.765,
+  "M_power": 0.618,
+  "cov": 0.741,
+  "n_multi": 7,
+  "multi_M_within": 6,
+  "multi_pair_cov": 0.7142857142857143
+ },
+ "wadi_L10_M": {
+  "n": 14,
+  "M_within": 0.857,
+  "M_power": 0.5,
+  "cov": 0.727,
+  "n_multi": 3,
+  "multi_M_within": 3,
+  "multi_pair_cov": 0.6666666666666666
+ },
+ "wadi_L30_M": {
+  "n": 14,
+  "M_within": 0.929,
+  "M_power": 0.679,
+  "cov": 0.909,
+  "n_multi": 3,
+  "multi_M_within": 3,
+  "multi_pair_cov": 1.0
+ },
+ "wadi_L60_M": {
+  "n": 14,
+  "M_within": 0.857,
+  "M_power": 0.75,
+  "cov": 0.818,
+  "n_multi": 3,
+  "multi_M_within": 3,
+  "multi_pair_cov": 1.0
+ }
+}

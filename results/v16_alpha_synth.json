@@ -1,0 +1,95 @@
+{
+ "n_seeds": 10,
+ "alpha": {
+  "0.05": {
+   "well-specified": {
+    "cov": 0.9575000000000001,
+    "size": 3.6235,
+    "empty": 0.0405,
+    "singleton": 0.867,
+    "worst_type": 0.9476941388065401
+   },
+   "saturating": {
+    "cov": 0.95,
+    "size": 5.035500000000001,
+    "empty": 0.0445,
+    "singleton": 0.8145,
+    "worst_type": 0.9315215284040986
+   },
+   "heavy tails t(3)": {
+    "cov": 0.943,
+    "size": 21.296,
+    "empty": 0.0195,
+    "singleton": 0.2675,
+    "worst_type": 0.9279765961088596
+   },
+   "autocorrelated noise": {
+    "cov": 0.9654999999999999,
+    "size": 5.127,
+    "empty": 0.031000000000000007,
+    "singleton": 0.8244999999999999,
+    "worst_type": 0.9573386207698178
+   }
+  },
+  "0.1": {
+   "well-specified": {
+    "cov": 0.9100000000000001,
+    "size": 3.2095,
+    "empty": 0.086,
+    "singleton": 0.8345,
+    "worst_type": 0.8976776917266186
+   },
+   "saturating": {
+    "cov": 0.9120000000000001,
+    "size": 4.6005,
+    "empty": 0.07500000000000001,
+    "singleton": 0.7975,
+    "worst_type": 0.8964437910735963
+   },
+   "heavy tails t(3)": {
+    "cov": 0.8865000000000001,
+    "size": 13.785000000000002,
+    "empty": 0.0625,
+    "singleton": 0.484,
+    "worst_type": 0.8775184695379581
+   },
+   "autocorrelated noise": {
+    "cov": 0.9260000000000002,
+    "size": 4.314500000000001,
+    "empty": 0.0675,
+    "singleton": 0.8155000000000001,
+    "worst_type": 0.9088887535185588
+   }
+  },
+  "0.2": {
+   "well-specified": {
+    "cov": 0.8379999999999999,
+    "size": 2.7485,
+    "empty": 0.1525,
+    "singleton": 0.7815000000000001,
+    "worst_type": 0.8170996083346804
+   },
+   "saturating": {
+    "cov": 0.8319999999999999,
+    "size": 4.0055000000000005,
+    "empty": 0.148,
+    "singleton": 0.743,
+    "worst_type": 0.8174704985879524
+   },
+   "heavy tails t(3)": {
+    "cov": 0.791,
+    "size": 8.2905,
+    "empty": 0.14550000000000002,
+    "singleton": 0.5875,
+    "worst_type": 0.7764238843619518
+   },
+   "autocorrelated noise": {
+    "cov": 0.8469999999999999,
+    "size": 3.8024999999999993,
+    "empty": 0.14300000000000002,
+    "singleton": 0.7535000000000001,
+    "worst_type": 0.8171494732452975
+   }
+  }
+ }
+}

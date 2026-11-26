@@ -1,0 +1,72 @@
+{
+ "culprit": {
+  "cov": 0.908,
+  "size_ne": 4.012520413718018,
+  "empty": 0.0815,
+  "singleton": 0.8225
+ },
+ "common": {
+  "cov": 0.911,
+  "size_ne": 4.022801302931596,
+  "empty": 0.079,
+  "singleton": 0.825
+ },
+ "same_sets": 1991,
+ "n": 2000,
+ "diffs": [
+  {
+   "innocents": 0,
+   "culprit": true,
+   "common": 1,
+   "culprit_set": 0
+  },
+  {
+   "innocents": 0,
+   "culprit": true,
+   "common": 1,
+   "culprit_set": 0
+  },
+  {
+   "innocents": 0,
+   "culprit": true,
+   "common": 1,
+   "culprit_set": 0
+  },
+  {
+   "innocents": 4,
+   "culprit": false,
+   "common": 30,
+   "culprit_set": 26
+  },
+  {
+   "innocents": 12,
+   "culprit": true,
+   "common": 30,
+   "culprit_set": 17
+  },
+  {
+   "innocents": 10,
+   "culprit": false,
+   "common": 30,
+   "culprit_set": 20
+  },
+  {
+   "innocents": 7,
+   "culprit": false,
+   "common": 30,
+   "culprit_set": 23
+  },
+  {
+   "innocents": 0,
+   "culprit": true,
+   "common": 1,
+   "culprit_set": 0
+  },
+  {
+   "innocents": 0,
+   "culprit": true,
+   "common": 1,
+   "culprit_set": 0
+  }
+ ]
+}

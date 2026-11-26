@@ -1,0 +1,298 @@
+{
+ "proposals": [
+  {
+   "edge": [
+    "adservice_latency",
+    "frontend_cpu"
+   ],
+   "heldout_mse": 0.49283731118796986,
+   "heldout_mse_with": 0.4932130817273794,
+   "gain": -0.0007624636586538447,
+   "kept": false
+  },
+  {
+   "edge": [
+    "adservice_latency",
+    "frontend_mem"
+   ],
+   "heldout_mse": 0.05685963691668407,
+   "heldout_mse_with": 0.05681670129915842,
+   "gain": 0.000755115928519956,
+   "kept": false
+  },
+  {
+   "edge": [
+    "cartservice_latency",
+    "frontend_cpu"
+   ],
+   "heldout_mse": 0.49283731118796986,
+   "heldout_mse_with": 0.49453560692681164,
+   "gain": -0.0034459561000932393,
+   "kept": false
+  },
+  {
+   "edge": [
+    "cartservice_latency",
+    "frontend_mem"
+   ],
+   "heldout_mse": 0.05685963691668407,
+   "heldout_mse_with": 0.05673291603909159,
+   "gain": 0.002228661392582487,
+   "kept": false
+  },
+  {
+   "edge": [
+    "checkoutservice_latency",
+    "frontend_cpu"
+   ],
+   "heldout_mse": 0.49283731118796986,
+   "heldout_mse_with": 0.49270741128265877,
+   "gain": 0.0002635756310697124,
+   "kept": false
+  },
+  {
+   "edge": [
+    "checkoutservice_latency",
+    "frontend_mem"
+   ],
+   "heldout_mse": 0.05685963691668407,
+   "heldout_mse_with": 0.05675737085779725,
+   "gain": 0.0017985703819506371,
+   "kept": false
+  },
+  {
+   "edge": [
+    "currencyservice_latency",
+    "frontend_cpu"
+   ],
+   "heldout_mse": 0.49283731118796986,
+   "heldout_mse_with": 0.49318065951004064,
+   "gain": -0.0006966768024181391,
+   "kept": false
+  },
+  {
+   "edge": [
+    "currencyservice_latency",
+    "frontend_mem"
+   ],
+   "heldout_mse": 0.05685963691668407,
+   "heldout_mse_with": 0.056778358079724464,
+   "gain": 0.0014294645792181093,
+   "kept": false
+  },
+  {
+   "edge": [
+    "productcatalogservice_latency",
+    "frontend_cpu"
+   ],
+   "heldout_mse": 0.49283731118796986,
+   "heldout_mse_with": 0.49335936240112716,
+   "gain": -0.0010592769689026227,
+   "kept": false
+  },
+  {
+   "edge": [
+    "productcatalogservice_latency",
+    "frontend_mem"
+   ],
+   "heldout_mse": 0.05685963691668407,
+   "heldout_mse_with": 0.05681582487790654,
+   "gain": 0.0007705296965178077,
+   "kept": false
+  },
+  {
+   "edge": [
+    "recommendationservice_latency",
+    "frontend_cpu"
+   ],
+   "heldout_mse": 0.49283731118796986,
+   "heldout_mse_with": 0.4933407378692896,
+   "gain": -0.0010214865431075193,
+   "kept": false
+  },
+  {
+   "edge": [
+    "recommendationservice_latency",
+    "frontend_mem"
+   ],
+   "heldout_mse": 0.05685963691668407,
+   "heldout_mse_with": 0.05680677264144129,
+   "gain": 0.0009297329020978573,
+   "kept": false
+  },
+  {
+   "edge": [
+    "shippingservice_latency",
+    "frontend_cpu"
+   ],
+   "heldout_mse": 0.49283731118796986,
+   "heldout_mse_with": 0.49328138005886796,
+   "gain": -0.0009010455596953904,
+   "kept": false
+  },
+  {
+   "edge": [
+    "shippingservice_latency",
+    "frontend_mem"
+   ],
+   "heldout_mse": 0.05685963691668407,
+   "heldout_mse_with": 0.05674849573518017,
+   "gain": 0.0019546586564869184,
+   "kept": false
+  },
+  {
+   "edge": [
+    "cartservice_latency",
+    "checkoutservice_cpu"
+   ],
+   "heldout_mse": 0.13285307436331706,
+   "heldout_mse_with": 0.13314917064639417,
+   "gain": -0.002228749951750153,
+   "kept": false
+  },
+  {
+   "edge": [
+    "cartservice_latency",
+    "checkoutservice_mem"
+   ],
+   "heldout_mse": 0.30057184365732575,
+   "heldout_mse_with": 0.300580038519386,
+   "gain": -2.726423726362448e-05,
+   "kept": false
+  },
+  {
+   "edge": [
+    "currencyservice_latency",
+    "checkoutservice_cpu"
+   ],
+   "heldout_mse": 0.13285307436331706,
+   "heldout_mse_with": 0.13165131956874068,
+   "gain": 0.009045743204179835,
+   "kept": false
+  },
+  {
+   "edge": [
+    "currencyservice_latency",
+    "checkoutservice_mem"
+   ],
+   "heldout_mse": 0.30057184365732575,
+   "heldout_mse_with": 0.30058042272524554,
+   "gain": -2.8542486932181532e-05,
+   "kept": false
+  },
+  {
+   "edge": [
+    "emailservice_latency",
+    "checkoutservice_cpu"
+   ],
+   "heldout_mse": 0.13285307436331706,
+   "heldout_mse_with": 0.1327075798828446,
+   "gain": 0.001095153282449246,
+   "kept": false
+  },
+  {
+   "edge": [
+    "emailservice_latency",
+    "checkoutservice_mem"
+   ],
+   "heldout_mse": 0.30057184365732575,
+   "heldout_mse_with": 0.3005728786414856,
+   "gain": -3.443383609136319e-06,
+   "kept": false
+  },
+  {
+   "edge": [
+    "paymentservice_latency",
+    "checkoutservice_cpu"
+   ],
+   "heldout_mse": 0.13285307436331706,
+   "heldout_mse_with": 0.13165616984913964,
+   "gain": 0.009009234599300364,
+   "kept": false
+  },
+  {
+   "edge": [
+    "paymentservice_latency",
+    "checkoutservice_mem"
+   ],
+   "heldout_mse": 0.30057184365732575,
+   "heldout_mse_with": 0.3005744872838111,
+   "gain": -8.795323118704346e-06,
+   "kept": false
+  },
+  {
+   "edge": [
+    "productcatalogservice_latency",
+    "checkoutservice_cpu"
+   ],
+   "heldout_mse": 0.13285307436331706,
+   "heldout_mse_with": 0.13136107461298377,
+   "gain": 0.01123044955853314,
+   "kept": true
+  },
+  {
+   "edge": [
+    "productcatalogservice_latency",
+    "checkoutservice_mem"
+   ],
+   "heldout_mse": 0.30057184365732575,
+   "heldout_mse_with": 0.30057767625751314,
+   "gain": -1.9405011848050435e-05,
+   "kept": false
+  },
+  {
+   "edge": [
+    "shippingservice_latency",
+    "checkoutservice_cpu"
+   ],
+   "heldout_mse": 0.13285307436331706,
+   "heldout_mse_with": 0.13072840178991,
+   "gain": 0.015992648898712436,
+   "kept": true
+  },
+  {
+   "edge": [
+    "shippingservice_latency",
+    "checkoutservice_mem"
+   ],
+   "heldout_mse": 0.30057184365732575,
+   "heldout_mse_with": 0.3005806947366853,
+   "gain": -2.9447466708187875e-05,
+   "kept": false
+  },
+  {
+   "edge": [
+    "productcatalogservice_latency",
+    "recommendationservice_cpu"
+   ],
+   "heldout_mse": 0.0904644044565926,
+   "heldout_mse_with": 0.08519625489556601,
+   "gain": 0.0582345022074886,
+   "kept": true
+  },
+  {
+   "edge": [
+    "productcatalogservice_latency",
+    "recommendationservice_mem"
+   ],
+   "heldout_mse": 0.13572388147763897,
+   "heldout_mse_with": 0.13568575256994223,
+   "gain": 0.00028092998285667026,
+   "kept": false
+  }
+ ],
+ "kept": [
+  [
+   "productcatalogservice_latency",
+   "checkoutservice_cpu"
+  ],
+  [
+   "shippingservice_latency",
+   "checkoutservice_cpu"
+  ],
+  [
+   "productcatalogservice_latency",
+   "recommendationservice_cpu"
+  ]
+ ]
+}

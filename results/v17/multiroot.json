@@ -1,0 +1,122 @@
+{
+ "alpha": 0.1,
+ "d": 30,
+ "L": 10,
+ "k": 2,
+ "rows": [
+  {
+   "models": "known",
+   "roots": 1,
+   "n": 1000,
+   "fwer_M": 0.092,
+   "power_M": 0.934,
+   "exact_M": 0.855,
+   "size_M": 1.032,
+   "cov_S": 0.901,
+   "khat_valid": 0.915,
+   "khat_dist": {
+    "0": 0.053,
+    "1": 0.862,
+    "2": 0.08,
+    "3": 0.005
+   },
+   "simult_fail": 0.091,
+   "cov_C": 0.901
+  },
+  {
+   "models": "known",
+   "roots": 2,
+   "n": 1000,
+   "fwer_M": 0.08,
+   "power_M": 0.9095,
+   "exact_M": 0.755,
+   "size_M": 1.902,
+   "cov_S": 0.915,
+   "khat_valid": 0.924,
+   "khat_dist": {
+    "0": 0.008,
+    "1": 0.156,
+    "2": 0.76,
+    "3": 0.076
+   },
+   "simult_fail": 0.009,
+   "cov_C": null
+  },
+  {
+   "models": "known",
+   "roots": 3,
+   "n": 1000,
+   "fwer_M": 0.069,
+   "power_M": 0.8866666666666666,
+   "exact_M": 0.666,
+   "size_M": 2.729,
+   "cov_S": null,
+   "khat_valid": 1.0,
+   "khat_dist": {
+    "0": 0.002,
+    "1": 0.043,
+    "2": 0.219,
+    "3": 0.736
+   },
+   "simult_fail": 0.002,
+   "cov_C": null
+  },
+  {
+   "models": "fitted",
+   "roots": 1,
+   "n": 1000,
+   "fwer_M": 0.097,
+   "power_M": 0.933,
+   "exact_M": 0.849,
+   "size_M": 1.033,
+   "cov_S": 0.899,
+   "khat_valid": 0.912,
+   "khat_dist": {
+    "0": 0.054,
+    "1": 0.858,
+    "2": 0.083,
+    "3": 0.005
+   },
+   "simult_fail": 0.094,
+   "cov_C": 0.899
+  },
+  {
+   "models": "fitted",
+   "roots": 2,
+   "n": 1000,
+   "fwer_M": 0.082,
+   "power_M": 0.909,
+   "exact_M": 0.752,
+   "size_M": 1.903,
+   "cov_S": 0.91,
+   "khat_valid": 0.921,
+   "khat_dist": {
+    "0": 0.008,
+    "1": 0.156,
+    "2": 0.757,
+    "3": 0.079
+   },
+   "simult_fail": 0.009,
+   "cov_C": null
+  },
+  {
+   "models": "fitted",
+   "roots": 3,
+   "n": 1000,
+   "fwer_M": 0.073,
+   "power_M": 0.8853333333333333,
+   "exact_M": 0.657,
+   "size_M": 2.729,
+   "cov_S": null,
+   "khat_valid": 1.0,
+   "khat_dist": {
+    "0": 0.002,
+    "1": 0.043,
+    "2": 0.224,
+    "3": 0.731
+   },
+   "simult_fail": 0.002,
+   "cov_C": null
+  }
+ ]
+}

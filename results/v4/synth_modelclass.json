@@ -1,0 +1,42 @@
+[
+ {
+  "setting": "well-specified",
+  "picks": [
+   "lin",
+   "lin",
+   "lin",
+   "flex",
+   "lin"
+  ]
+ },
+ {
+  "setting": "saturating",
+  "picks": [
+   "flex",
+   "flex",
+   "flex",
+   "flex",
+   "flex"
+  ]
+ },
+ {
+  "setting": "heavy tails t(3)",
+  "picks": [
+   "lin",
+   "lin",
+   "flex",
+   "lin",
+   "lin"
+  ]
+ },
+ {
+  "setting": "autocorrelated noise",
+  "picks": [
+   "lin",
+   "lin",
+   "lin",
+   "lin",
+   "lin"
+  ]
+ }
+]

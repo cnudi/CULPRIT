@@ -1,0 +1,80 @@
+{
+ "culprit": {},
+ "methods": {
+  "ob_dowhy_L10": {
+   "n": 41,
+   "n_failed": 0,
+   "n_not_run": 84,
+   "AC1": 0.244,
+   "AC3": 0.463,
+   "AC5": 0.756,
+   "Avg5": 0.473,
+   "label_set": {
+    "cov": 0.976,
+    "ci": [
+     0.871,
+     0.999
+    ],
+    "size": 8.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.2,
+    "delay": 0.1,
+    "disk": 0.4,
+    "loss": 0.5,
+    "mem": 0.0
+   },
+   "sec_mean": 88.28
+  },
+  "ob_dowhy_L30": {
+   "n": 41,
+   "n_failed": 0,
+   "n_not_run": 84,
+   "AC1": 0.512,
+   "AC3": 0.829,
+   "AC5": 0.878,
+   "Avg5": 0.751,
+   "label_set": {
+    "cov": 0.951,
+    "ci": [
+     0.835,
+     0.994
+    ],
+    "size": 6.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.5,
+    "delay": 0.7,
+    "disk": 0.4,
+    "loss": 0.667,
+    "mem": 0.2
+   },
+   "sec_mean": 88.66
+  },
+  "ob_dowhy_L60": {
+   "n": 39,
+   "n_failed": 0,
+   "n_not_run": 86,
+   "AC1": 0.436,
+   "AC3": 0.769,
+   "AC5": 0.872,
+   "Avg5": 0.708,
+   "label_set": {
+    "cov": 0.949,
+    "ci": [
+     0.827,
+     0.994
+    ],
+    "size": 7.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.6,
+    "delay": 0.6,
+    "disk": 0.222,
+    "loss": 0.2,
+    "mem": 0.4
+   },
+   "sec_mean": 95.29
+  }
+ }
+}

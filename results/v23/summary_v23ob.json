@@ -1,0 +1,74 @@
+{
+ "windows": {
+  "doc": {
+   "10": {
+    "n": 125,
+    "cov": 0.928,
+    "size": 11.114754098360656,
+    "empty": 0.024,
+    "unflagged": 113,
+    "cov_flagged": 0.25,
+    "normal_flag": 0.04666666666666667
+   },
+   "30": {
+    "n": 125,
+    "cov": 0.912,
+    "size": 7.358974358974359,
+    "empty": 0.064,
+    "unflagged": 69,
+    "cov_flagged": 0.8214285714285714,
+    "normal_flag": 0.056
+   },
+   "60": {
+    "n": 125,
+    "cov": 0.736,
+    "size": 4.376237623762377,
+    "empty": 0.192,
+    "unflagged": 32,
+    "cov_flagged": 0.6559139784946236,
+    "normal_flag": 0.12643678160919541
+   }
+  },
+  "empty": {
+   "10": {
+    "n": 125,
+    "cov": 0.936,
+    "size": 11.19672131147541,
+    "empty": 0.024,
+    "unflagged": 115,
+    "cov_flagged": 0.2,
+    "normal_flag": 0.05333333333333334
+   },
+   "30": {
+    "n": 125,
+    "cov": 0.88,
+    "size": 7.62280701754386,
+    "empty": 0.088,
+    "unflagged": 71,
+    "cov_flagged": 0.7592592592592593,
+    "normal_flag": 0.064
+   },
+   "60": {
+    "n": 125,
+    "cov": 0.656,
+    "size": 3.5638297872340425,
+    "empty": 0.248,
+    "unflagged": 22,
+    "cov_flagged": 0.5825242718446602,
+    "normal_flag": 0.16091954022988506
+   }
+  }
+ },
+ "table5": {
+  "empty": "0.82 & 7.5"
+ },
+ "graph_info": {
+  "empty": {
+   "graph": "empty",
+   "kmax": 4,
+   "n_doc_edges": 34,
+   "n_edges": 0,
+   "shared_with_doc": 0
+  }
+ }
+}

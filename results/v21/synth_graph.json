@@ -1,0 +1,37 @@
+{
+ "variants": {
+  "true": {
+   "cov": 0.908,
+   "size": 3.6855,
+   "size_ne": 4.012520413718018,
+   "empty": 0.0815,
+   "a2_holds": 1.0,
+   "cov_a2_holds": 0.908,
+   "cov_a2_fails": null
+  },
+  "empty": {
+   "cov": 0.478,
+   "size": 11.918,
+   "size_ne": 22.831417624521073,
+   "empty": 0.478,
+   "a2_holds": 0.0,
+   "cov_a2_holds": null,
+   "cov_a2_fails": 0.478
+  },
+  "learned": {
+   "cov": 0.908,
+   "size": 3.6825,
+   "size_ne": 4.007072905331882,
+   "empty": 0.081,
+   "a2_holds": 1.0,
+   "cov_a2_holds": 0.908,
+   "cov_a2_fails": null
+  }
+ },
+ "edges": {
+  "true": 43.6,
+  "learned": 45.6,
+  "shared": 43.6
+ },
+ "n_incidents": 2000
+}

@@ -1,0 +1,505 @@
+{
+ "culprit": {},
+ "methods": {
+  "ob_baro_L10": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.432,
+   "AC3": 0.632,
+   "AC5": 0.704,
+   "Avg5": 0.595,
+   "label_set": {
+    "cov": 0.952,
+    "ci": [
+     0.898,
+     0.982
+    ],
+    "size": 10.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.56,
+    "delay": 0.2,
+    "disk": 0.52,
+    "loss": 0.36,
+    "mem": 0.52
+   },
+   "sec_mean": 0.05
+  },
+  "ob_baro_L30": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.832,
+   "AC3": 0.952,
+   "AC5": 0.984,
+   "Avg5": 0.936,
+   "label_set": {
+    "cov": 0.936,
+    "ci": [
+     0.878,
+     0.972
+    ],
+    "size": 2.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.92,
+    "delay": 0.88,
+    "disk": 0.92,
+    "loss": 0.44,
+    "mem": 1.0
+   },
+   "sec_mean": 0.05
+  },
+  "ob_baro_L60": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.856,
+   "AC3": 0.96,
+   "AC5": 0.984,
+   "Avg5": 0.941,
+   "label_set": {
+    "cov": 0.92,
+    "ci": [
+     0.858,
+     0.961
+    ],
+    "size": 2.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.96,
+    "delay": 0.84,
+    "disk": 0.96,
+    "loss": 0.52,
+    "mem": 1.0
+   },
+   "sec_mean": 0.05
+  },
+  "ob_baro_default": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.736,
+   "AC3": 0.928,
+   "AC5": 0.984,
+   "Avg5": 0.896,
+   "label_set": {
+    "cov": 0.928,
+    "ci": [
+     0.868,
+     0.967
+    ],
+    "size": 3.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.92,
+    "delay": 0.64,
+    "disk": 0.72,
+    "loss": 0.44,
+    "mem": 0.96
+   },
+   "sec_mean": 0.05
+  },
+  "ob_circa_L10": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.416,
+   "AC3": 0.712,
+   "AC5": 0.8,
+   "Avg5": 0.656,
+   "label_set": {
+    "cov": 0.936,
+    "ci": [
+     0.878,
+     0.972
+    ],
+    "size": 8.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.64,
+    "delay": 0.24,
+    "disk": 0.56,
+    "loss": 0.28,
+    "mem": 0.36
+   },
+   "sec_mean": 4.45
+  },
+  "ob_circa_L30": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.64,
+   "AC3": 0.928,
+   "AC5": 0.976,
+   "Avg5": 0.866,
+   "label_set": {
+    "cov": 0.928,
+    "ci": [
+     0.868,
+     0.967
+    ],
+    "size": 3.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.84,
+    "delay": 0.68,
+    "disk": 0.72,
+    "loss": 0.2,
+    "mem": 0.76
+   },
+   "sec_mean": 3.49
+  },
+  "ob_circa_L60": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.696,
+   "AC3": 0.92,
+   "AC5": 0.944,
+   "Avg5": 0.874,
+   "label_set": {
+    "cov": 0.92,
+    "ci": [
+     0.858,
+     0.961
+    ],
+    "size": 3.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.72,
+    "delay": 0.76,
+    "disk": 0.76,
+    "loss": 0.44,
+    "mem": 0.8
+   },
+   "sec_mean": 4.08
+  },
+  "ob_circa_default": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.616,
+   "AC3": 0.896,
+   "AC5": 0.968,
+   "Avg5": 0.85,
+   "label_set": {
+    "cov": 0.944,
+    "ci": [
+     0.888,
+     0.977
+    ],
+    "size": 4.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.64,
+    "delay": 0.72,
+    "disk": 0.72,
+    "loss": 0.32,
+    "mem": 0.68
+   },
+   "sec_mean": 5.51
+  },
+  "ob_e_diagnosis_L10": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.104,
+   "AC3": 0.256,
+   "AC5": 0.256,
+   "Avg5": 0.214,
+   "label_set": {
+    "cov": 0.992,
+    "ci": [
+     0.956,
+     1.0
+    ],
+    "size": 13.416
+   },
+   "AC1_by_fault": {
+    "cpu": 0.0,
+    "delay": 0.16,
+    "disk": 0.04,
+    "loss": 0.2,
+    "mem": 0.12
+   },
+   "sec_mean": 1.0
+  },
+  "ob_e_diagnosis_L30": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.192,
+   "AC3": 0.416,
+   "AC5": 0.416,
+   "Avg5": 0.35,
+   "label_set": {
+    "cov": 0.992,
+    "ci": [
+     0.956,
+     1.0
+    ],
+    "size": 13.416
+   },
+   "AC1_by_fault": {
+    "cpu": 0.16,
+    "delay": 0.2,
+    "disk": 0.2,
+    "loss": 0.16,
+    "mem": 0.24
+   },
+   "sec_mean": 1.89
+  },
+  "ob_e_diagnosis_L60": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.176,
+   "AC3": 0.368,
+   "AC5": 0.368,
+   "Avg5": 0.314,
+   "label_set": {
+    "cov": 0.992,
+    "ci": [
+     0.956,
+     1.0
+    ],
+    "size": 13.416
+   },
+   "AC1_by_fault": {
+    "cpu": 0.12,
+    "delay": 0.2,
+    "disk": 0.2,
+    "loss": 0.12,
+    "mem": 0.24
+   },
+   "sec_mean": 1.94
+  },
+  "ob_e_diagnosis_default": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.032,
+   "AC3": 0.232,
+   "AC5": 0.232,
+   "Avg5": 0.173,
+   "label_set": {
+    "cov": 0.992,
+    "ci": [
+     0.956,
+     1.0
+    ],
+    "size": 13.416
+   },
+   "AC1_by_fault": {
+    "cpu": 0.0,
+    "delay": 0.04,
+    "disk": 0.12,
+    "loss": 0.0,
+    "mem": 0.0
+   },
+   "sec_mean": 2.08
+  },
+  "ob_nsigma_L10": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.432,
+   "AC3": 0.56,
+   "AC5": 0.608,
+   "Avg5": 0.541,
+   "label_set": {
+    "cov": 0.936,
+    "ci": [
+     0.878,
+     0.972
+    ],
+    "size": 11.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.52,
+    "delay": 0.24,
+    "disk": 0.56,
+    "loss": 0.4,
+    "mem": 0.44
+   },
+   "sec_mean": 0.03
+  },
+  "ob_nsigma_L30": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.832,
+   "AC3": 0.944,
+   "AC5": 0.984,
+   "Avg5": 0.928,
+   "label_set": {
+    "cov": 0.904,
+    "ci": [
+     0.838,
+     0.949
+    ],
+    "size": 2.904
+   },
+   "AC1_by_fault": {
+    "cpu": 1.0,
+    "delay": 0.76,
+    "disk": 0.92,
+    "loss": 0.48,
+    "mem": 1.0
+   },
+   "sec_mean": 0.04
+  },
+  "ob_nsigma_L60": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.792,
+   "AC3": 0.944,
+   "AC5": 1.0,
+   "Avg5": 0.915,
+   "label_set": {
+    "cov": 0.944,
+    "ci": [
+     0.888,
+     0.977
+    ],
+    "size": 3.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.96,
+    "delay": 0.56,
+    "disk": 0.92,
+    "loss": 0.56,
+    "mem": 0.96
+   },
+   "sec_mean": 0.04
+  },
+  "ob_nsigma_default": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.624,
+   "AC3": 0.856,
+   "AC5": 0.96,
+   "Avg5": 0.819,
+   "label_set": {
+    "cov": 0.92,
+    "ci": [
+     0.858,
+     0.961
+    ],
+    "size": 4.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.84,
+    "delay": 0.36,
+    "disk": 0.56,
+    "loss": 0.4,
+    "mem": 0.96
+   },
+   "sec_mean": 0.04
+  },
+  "ob_pc_pagerank_L10": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.04,
+   "AC3": 0.2,
+   "AC5": 0.376,
+   "Avg5": 0.213,
+   "label_set": {
+    "cov": 0.912,
+    "ci": [
+     0.848,
+     0.955
+    ],
+    "size": 11.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.0,
+    "delay": 0.04,
+    "disk": 0.04,
+    "loss": 0.04,
+    "mem": 0.08
+   },
+   "sec_mean": 3.33
+  },
+  "ob_pc_pagerank_L30": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.12,
+   "AC3": 0.288,
+   "AC5": 0.464,
+   "Avg5": 0.282,
+   "label_set": {
+    "cov": 0.944,
+    "ci": [
+     0.888,
+     0.977
+    ],
+    "size": 11.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.2,
+    "delay": 0.08,
+    "disk": 0.08,
+    "loss": 0.12,
+    "mem": 0.12
+   },
+   "sec_mean": 3.53
+  },
+  "ob_pc_pagerank_L60": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.08,
+   "AC3": 0.248,
+   "AC5": 0.488,
+   "Avg5": 0.269,
+   "label_set": {
+    "cov": 0.912,
+    "ci": [
+     0.848,
+     0.955
+    ],
+    "size": 11.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.04,
+    "delay": 0.08,
+    "disk": 0.08,
+    "loss": 0.08,
+    "mem": 0.12
+   },
+   "sec_mean": 3.92
+  },
+  "ob_pc_pagerank_default": {
+   "n": 125,
+   "n_failed": 0,
+   "n_not_run": 0,
+   "AC1": 0.136,
+   "AC3": 0.36,
+   "AC5": 0.488,
+   "Avg5": 0.336,
+   "label_set": {
+    "cov": 0.944,
+    "ci": [
+     0.888,
+     0.977
+    ],
+    "size": 12.0
+   },
+   "AC1_by_fault": {
+    "cpu": 0.04,
+    "delay": 0.16,
+    "disk": 0.28,
+    "loss": 0.12,
+    "mem": 0.08
+   },
+   "sec_mean": 5.34
+  }
+ }
+}

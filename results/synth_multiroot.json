@@ -1,0 +1,34 @@
+{
+ "1": {
+  "n": 1000,
+  "cov": 0.916,
+  "khat_eq": 0.841,
+  "khat_le": 0.923,
+  "C_empty": 0.077,
+  "C_hit": 0.916,
+  "C_size": 3.297,
+  "n_pairs": 59.892,
+  "n_pairs_med": 29.0,
+  "union": 27.741,
+  "union_med": 30.0,
+  "M": 0.994,
+  "n_scored": 91.218,
+  "n_all": 466
+ },
+ "2": {
+  "n": 1000,
+  "cov": 0.926,
+  "khat_eq": 0.74,
+  "khat_le": 0.937,
+  "C_empty": 0.803,
+  "C_hit": 0.197,
+  "C_size": 0.487,
+  "n_pairs": 10.478,
+  "n_pairs_med": 1.0,
+  "union": 7.371,
+  "union_med": 2.0,
+  "M": 1.86,
+  "n_scored": 41.514,
+  "n_all": 466
+ }
+}

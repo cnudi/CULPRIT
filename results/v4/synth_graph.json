@@ -1,0 +1,180 @@
+{
+ "variants": {
+  "true": {
+   "cov": 0.9,
+   "size": 3.347,
+   "median": 1.0,
+   "delta": 0.0
+  },
+  "missing 20%": {
+   "cov": 0.59,
+   "size": 4.234,
+   "median": 1.0,
+   "delta": 0.7035
+  },
+  "spurious 20%": {
+   "cov": 0.898,
+   "size": 3.346,
+   "median": 1.0,
+   "delta": 0.0
+  },
+  "missing + doc agent": {
+   "cov": 0.742,
+   "size": 3.68,
+   "median": 1.0,
+   "delta": 0.4395
+  },
+  "missing + screening agent": {
+   "cov": 0.9,
+   "size": 3.347,
+   "median": 1.0,
+   "delta": 0.0
+  },
+  "hedge {doc, screening}": {
+   "cov": 0.914,
+   "size": 3.92,
+   "median": 1.0,
+   "delta": 0.0
+  }
+ },
+ "help_hurt": {
+  "missing + doc agent": {
+   "help": 0.181,
+   "hurt": 0.029,
+   "smaller": 0.03,
+   "larger": 0.0015
+  },
+  "missing + screening agent": {
+   "help": 0.339,
+   "hurt": 0.029,
+   "smaller": 0.0445,
+   "larger": 0.002
+  }
+ },
+ "edits": [
+  {
+   "proposed": 17,
+   "accepted": 8,
+   "true_adds": 7,
+   "decoy_adds": 1,
+   "deletions": 0,
+   "missing_after": 2,
+   "missing_before": 9,
+   "screen_true_adds": 9,
+   "screen_spurious_adds": 0,
+   "screen_missing_after": 0
+  },
+  {
+   "proposed": 17,
+   "accepted": 8,
+   "true_adds": 7,
+   "decoy_adds": 1,
+   "deletions": 0,
+   "missing_after": 2,
+   "missing_before": 9,
+   "screen_true_adds": 9,
+   "screen_spurious_adds": 0,
+   "screen_missing_after": 0
+  },
+  {
+   "proposed": 15,
+   "accepted": 7,
+   "true_adds": 6,
+   "decoy_adds": 1,
+   "deletions": 0,
+   "missing_after": 2,
+   "missing_before": 8,
+   "screen_true_adds": 8,
+   "screen_spurious_adds": 0,
+   "screen_missing_after": 0
+  },
+  {
+   "proposed": 15,
+   "accepted": 6,
+   "true_adds": 6,
+   "decoy_adds": 0,
+   "deletions": 0,
+   "missing_after": 2,
+   "missing_before": 8,
+   "screen_true_adds": 8,
+   "screen_spurious_adds": 1,
+   "screen_missing_after": 0
+  },
+  {
+   "proposed": 17,
+   "accepted": 8,
+   "true_adds": 7,
+   "decoy_adds": 1,
+   "deletions": 0,
+   "missing_after": 2,
+   "missing_before": 9,
+   "screen_true_adds": 9,
+   "screen_spurious_adds": 0,
+   "screen_missing_after": 0
+  },
+  {
+   "proposed": 17,
+   "accepted": 8,
+   "true_adds": 7,
+   "decoy_adds": 1,
+   "deletions": 0,
+   "missing_after": 2,
+   "missing_before": 9,
+   "screen_true_adds": 9,
+   "screen_spurious_adds": 0,
+   "screen_missing_after": 0
+  },
+  {
+   "proposed": 17,
+   "accepted": 8,
+   "true_adds": 7,
+   "decoy_adds": 1,
+   "deletions": 0,
+   "missing_after": 2,
+   "missing_before": 9,
+   "screen_true_adds": 9,
+   "screen_spurious_adds": 0,
+   "screen_missing_after": 0
+  },
+  {
+   "proposed": 15,
+   "accepted": 6,
+   "true_adds": 6,
+   "decoy_adds": 0,
+   "deletions": 0,
+   "missing_after": 2,
+   "missing_before": 8,
+   "screen_true_adds": 8,
+   "screen_spurious_adds": 0,
+   "screen_missing_after": 0
+  },
+  {
+   "proposed": 17,
+   "accepted": 7,
+   "true_adds": 7,
+   "decoy_adds": 0,
+   "deletions": 0,
+   "missing_after": 2,
+   "missing_before": 9,
+   "screen_true_adds": 9,
+   "screen_spurious_adds": 0,
+   "screen_missing_after": 0
+  },
+  {
+   "proposed": 17,
+   "accepted": 9,
+   "true_adds": 7,
+   "decoy_adds": 2,
+   "deletions": 0,
+   "missing_after": 2,
+   "missing_before": 9,
+   "screen_true_adds": 9,
+   "screen_spurious_adds": 0,
+   "screen_missing_after": 0
+  }
+ ],
+ "missing_cov_by_a2": {
+  "holds": 0.9089376053962901,
+  "fails": 0.45557924662402277
+ }
+}

@@ -1,0 +1,1 @@
+{"id": "adservice_cpu_1", "service": "adservice", "fault": "cpu", "n_services": 14, "post_rows": 60, "status": "ok", "rank": 6, "top": ["productcatalogservice", "cartservice", "emailservice", "shippingservice", "checkoutservice", "adservice", "currencyservice", "frontend", "main", "paymentservice"], "stderr": "", "seconds": 775.455}

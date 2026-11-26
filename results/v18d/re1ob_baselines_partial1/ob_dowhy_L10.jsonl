@@ -1,0 +1,125 @@
+{"id": "adservice_cpu_1", "service": "adservice", "fault": "cpu", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 1, "top": ["adservice", "currencyservice", "cartservice", "frontend", "shippingservice", "productcatalogservice", "paymentservice", "checkoutservice", "emailservice", "recommendationservice"], "n_scored": 30, "n_rows": 5, "seconds": 53.2}
+{"id": "adservice_cpu_2", "service": "adservice", "fault": "cpu", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 3, "top": ["currencyservice", "cartservice", "adservice", "productcatalogservice", "shippingservice", "frontend", "checkoutservice", "emailservice", "paymentservice", "recommendationservice"], "n_scored": 30, "n_rows": 5, "seconds": 49.05}
+{"id": "adservice_cpu_3", "service": "adservice", "fault": "cpu", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 3, "top": ["recommendationservice", "frontend", "adservice", "currencyservice", "productcatalogservice", "shippingservice", "paymentservice", "emailservice", "checkoutservice", "cartservice"], "n_scored": 30, "n_rows": 5, "seconds": 49.94}
+{"id": "adservice_cpu_4", "service": "adservice", "fault": "cpu", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 3, "top": ["productcatalogservice", "currencyservice", "adservice", "shippingservice", "paymentservice", "cartservice", "recommendationservice", "emailservice", "checkoutservice", "frontend"], "n_scored": 30, "n_rows": 5, "seconds": 51.54}
+{"id": "adservice_cpu_5", "service": "adservice", "fault": "cpu", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 1, "top": ["adservice", "frontend", "cartservice", "recommendationservice", "paymentservice", "emailservice", "checkoutservice", "productcatalogservice", "currencyservice", "shippingservice"], "n_scored": 30, "n_rows": 5, "seconds": 46.88}
+{"id": "adservice_delay_1", "service": "adservice", "fault": "delay", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 4, "top": ["frontend", "cartservice", "recommendationservice", "adservice", "productcatalogservice", "checkoutservice", "emailservice", "currencyservice", "shippingservice", "paymentservice"], "n_scored": 40, "n_rows": 5, "seconds": 114.33}
+{"id": "adservice_delay_2", "service": "adservice", "fault": "delay", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 5, "top": ["recommendationservice", "cartservice", "frontend", "shippingservice", "adservice", "productcatalogservice", "checkoutservice", "currencyservice", "paymentservice", "emailservice"], "n_scored": 39, "n_rows": 5, "seconds": 112.39}
+{"id": "adservice_delay_3", "service": "adservice", "fault": "delay", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 8, "top": ["currencyservice", "frontend", "cartservice", "productcatalogservice", "emailservice", "recommendationservice", "shippingservice", "adservice", "paymentservice", "checkoutservice"], "n_scored": 40, "n_rows": 5, "seconds": 111.25}
+{"id": "adservice_delay_4", "service": "adservice", "fault": "delay", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 3, "top": ["shippingservice", "cartservice", "adservice", "currencyservice", "checkoutservice", "recommendationservice", "frontend", "productcatalogservice", "emailservice", "paymentservice"], "n_scored": 39, "n_rows": 5, "seconds": 106.33}
+{"id": "adservice_delay_5", "service": "adservice", "fault": "delay", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 1, "top": ["adservice", "shippingservice", "cartservice", "productcatalogservice", "frontend", "emailservice", "checkoutservice", "recommendationservice", "currencyservice", "paymentservice"], "n_scored": 40, "n_rows": 5, "seconds": 113.6}
+{"id": "adservice_disk_1", "service": "adservice", "fault": "disk", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 1, "top": ["adservice", "shippingservice", "currencyservice", "productcatalogservice", "cartservice", "recommendationservice", "frontend", "paymentservice", "checkoutservice", "emailservice"], "n_scored": 40, "n_rows": 5, "seconds": 111.0}
+{"id": "adservice_disk_2", "service": "adservice", "fault": "disk", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 1, "top": ["adservice", "cartservice", "recommendationservice", "currencyservice", "checkoutservice", "productcatalogservice", "paymentservice", "shippingservice", "emailservice", "frontend"], "n_scored": 40, "n_rows": 5, "seconds": 112.54}
+{"id": "adservice_disk_3", "service": "adservice", "fault": "disk", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 1, "top": ["adservice", "emailservice", "productcatalogservice", "frontend", "recommendationservice", "checkoutservice", "shippingservice", "cartservice", "paymentservice", "currencyservice"], "n_scored": 40, "n_rows": 5, "seconds": 111.7}
+{"id": "adservice_disk_4", "service": "adservice", "fault": "disk", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 5, "top": ["cartservice", "recommendationservice", "productcatalogservice", "currencyservice", "adservice", "frontend", "checkoutservice", "emailservice", "shippingservice", "paymentservice"], "n_scored": 40, "n_rows": 5, "seconds": 111.82}
+{"id": "adservice_disk_5", "service": "adservice", "fault": "disk", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 2, "top": ["currencyservice", "adservice", "cartservice", "shippingservice", "recommendationservice", "frontend", "checkoutservice", "emailservice", "paymentservice", "productcatalogservice"], "n_scored": 40, "n_rows": 5, "seconds": 109.99}
+{"id": "adservice_loss_1", "service": "adservice", "fault": "loss", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 4, "top": ["productcatalogservice", "currencyservice", "cartservice", "adservice", "recommendationservice", "checkoutservice", "shippingservice", "paymentservice", "emailservice", "frontend"], "n_scored": 40, "n_rows": 5, "seconds": 110.62}
+{"id": "adservice_loss_2", "service": "adservice", "fault": "loss", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 1, "top": ["adservice", "cartservice", "recommendationservice", "currencyservice", "productcatalogservice", "shippingservice", "frontend", "checkoutservice", "paymentservice", "emailservice"], "n_scored": 40, "n_rows": 5, "seconds": 110.74}
+{"id": "adservice_loss_3", "service": "adservice", "fault": "loss", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 8, "top": ["frontend", "productcatalogservice", "currencyservice", "cartservice", "shippingservice", "recommendationservice", "checkoutservice", "adservice", "emailservice", "paymentservice"], "n_scored": 40, "n_rows": 5, "seconds": 111.1}
+{"id": "adservice_loss_4", "service": "adservice", "fault": "loss", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 1, "top": ["adservice", "frontend", "currencyservice", "recommendationservice", "emailservice", "shippingservice", "checkoutservice", "paymentservice", "cartservice", "productcatalogservice"], "n_scored": 40, "n_rows": 5, "seconds": 111.88}
+{"id": "adservice_loss_5", "service": "adservice", "fault": "loss", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 3, "top": ["frontend", "cartservice", "adservice", "productcatalogservice", "shippingservice", "currencyservice", "recommendationservice", "emailservice", "checkoutservice", "paymentservice"], "n_scored": 40, "n_rows": 5, "seconds": 110.38}
+{"id": "adservice_mem_1", "service": "adservice", "fault": "mem", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 7, "top": ["frontend", "recommendationservice", "shippingservice", "productcatalogservice", "cartservice", "currencyservice", "adservice", "paymentservice", "checkoutservice", "emailservice"], "n_scored": 30, "n_rows": 5, "seconds": 45.7}
+{"id": "adservice_mem_2", "service": "adservice", "fault": "mem", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 5, "top": ["productcatalogservice", "shippingservice", "currencyservice", "frontend", "adservice", "recommendationservice", "checkoutservice", "paymentservice", "cartservice", "emailservice"], "n_scored": 30, "n_rows": 5, "seconds": 45.39}
+{"id": "adservice_mem_3", "service": "adservice", "fault": "mem", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 4, "top": ["productcatalogservice", "currencyservice", "frontend", "adservice", "cartservice", "shippingservice", "recommendationservice", "checkoutservice", "paymentservice", "emailservice"], "n_scored": 30, "n_rows": 5, "seconds": 46.04}
+{"id": "adservice_mem_4", "service": "adservice", "fault": "mem", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 3, "top": ["productcatalogservice", "frontend", "adservice", "currencyservice", "paymentservice", "cartservice", "checkoutservice", "shippingservice", "recommendationservice", "emailservice"], "n_scored": 30, "n_rows": 5, "seconds": 44.81}
+{"id": "adservice_mem_5", "service": "adservice", "fault": "mem", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 8, "top": ["productcatalogservice", "currencyservice", "shippingservice", "recommendationservice", "cartservice", "frontend", "checkoutservice", "adservice", "paymentservice", "emailservice"], "n_scored": 30, "n_rows": 5, "seconds": 46.27}
+{"id": "cartservice_cpu_1", "service": "cartservice", "fault": "cpu", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 5, "top": ["productcatalogservice", "frontend", "currencyservice", "adservice", "cartservice", "shippingservice", "checkoutservice", "recommendationservice", "emailservice", "paymentservice"], "n_scored": 30, "n_rows": 5, "seconds": 45.94}
+{"id": "cartservice_cpu_2", "service": "cartservice", "fault": "cpu", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 4, "top": ["productcatalogservice", "frontend", "recommendationservice", "cartservice", "shippingservice", "paymentservice", "checkoutservice", "emailservice", "adservice", "currencyservice"], "n_scored": 30, "n_rows": 5, "seconds": 46.44}
+{"id": "cartservice_cpu_3", "service": "cartservice", "fault": "cpu", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 8, "top": ["emailservice", "frontend", "adservice", "shippingservice", "currencyservice", "recommendationservice", "paymentservice", "cartservice", "checkoutservice", "productcatalogservice"], "n_scored": 30, "n_rows": 5, "seconds": 50.29}
+{"id": "cartservice_cpu_4", "service": "cartservice", "fault": "cpu", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 6, "top": ["productcatalogservice", "currencyservice", "adservice", "shippingservice", "frontend", "cartservice", "checkoutservice", "recommendationservice", "paymentservice", "emailservice"], "n_scored": 30, "n_rows": 5, "seconds": 50.26}
+{"id": "cartservice_cpu_5", "service": "cartservice", "fault": "cpu", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 6, "top": ["frontend", "adservice", "currencyservice", "paymentservice", "productcatalogservice", "cartservice", "recommendationservice", "shippingservice", "checkoutservice", "emailservice"], "n_scored": 30, "n_rows": 5, "seconds": 49.42}
+{"id": "cartservice_delay_1", "service": "cartservice", "fault": "delay", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 5, "top": ["frontend", "checkoutservice", "productcatalogservice", "currencyservice", "cartservice", "recommendationservice", "emailservice", "adservice", "shippingservice", "paymentservice"], "n_scored": 39, "n_rows": 5, "seconds": 116.43}
+{"id": "cartservice_delay_2", "service": "cartservice", "fault": "delay", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 5, "top": ["frontend", "productcatalogservice", "recommendationservice", "currencyservice", "cartservice", "adservice", "checkoutservice", "paymentservice", "shippingservice", "emailservice"], "n_scored": 40, "n_rows": 5, "seconds": 116.97}
+{"id": "cartservice_delay_3", "service": "cartservice", "fault": "delay", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 10, "top": ["frontend", "checkoutservice", "adservice", "recommendationservice", "currencyservice", "shippingservice", "emailservice", "paymentservice", "productcatalogservice", "cartservice"], "n_scored": 39, "n_rows": 5, "seconds": 113.75}
+{"id": "cartservice_delay_4", "service": "cartservice", "fault": "delay", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 7, "top": ["frontend", "productcatalogservice", "recommendationservice", "currencyservice", "shippingservice", "adservice", "cartservice", "checkoutservice", "emailservice", "paymentservice"], "n_scored": 40, "n_rows": 5, "seconds": 114.57}
+{"id": "cartservice_delay_5", "service": "cartservice", "fault": "delay", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 7, "top": ["recommendationservice", "frontend", "adservice", "shippingservice", "emailservice", "currencyservice", "cartservice", "checkoutservice", "productcatalogservice", "paymentservice"], "n_scored": 39, "n_rows": 5, "seconds": 104.94}
+{"id": "cartservice_disk_1", "service": "cartservice", "fault": "disk", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 1, "top": ["cartservice", "adservice", "currencyservice", "emailservice", "productcatalogservice", "frontend", "paymentservice", "shippingservice", "recommendationservice", "checkoutservice"], "n_scored": 40, "n_rows": 5, "seconds": 108.7}
+{"id": "cartservice_disk_2", "service": "cartservice", "fault": "disk", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 2, "top": ["productcatalogservice", "cartservice", "currencyservice", "adservice", "recommendationservice", "frontend", "emailservice", "shippingservice", "paymentservice", "checkoutservice"], "n_scored": 40, "n_rows": 5, "seconds": 110.04}
+{"id": "cartservice_disk_3", "service": "cartservice", "fault": "disk", "n_services": 14, "post_rows": 10, "status": "ok", "rank": 2, "top": ["frontend", "cartservice", "currencyservice", "recommendationservice", "adservice", "productcatalogservice", "checkoutservice", "shippingservice", "emailservice", "paymentservice"], "n_scored": 40, "n_rows": 5, "seconds": 108.92}
+{"id": "cartservice_disk_4", "service": "cartservice", "fault": "disk", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 4, "top": ["frontend", "adservice", "productcatalogservice", "cartservice", "checkoutservice", "recommendationservice", "shippingservice", "currencyservice", "paymentservice", "emailservice"], "n_scored": 40, "n_rows": 5, "seconds": 112.78}
+{"id": "cartservice_disk_5", "service": "cartservice", "fault": "disk", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 5, "top": ["currencyservice", "recommendationservice", "productcatalogservice", "frontend", "cartservice", "adservice", "emailservice", "paymentservice", "checkoutservice", "shippingservice"], "n_scored": 40, "n_rows": 5, "seconds": 110.8}
+{"id": "cartservice_loss_1", "service": "cartservice", "fault": "loss", "n_services": 13, "post_rows": 10, "status": "ok", "rank": 1, "top": ["cartservice", "shippingservice", "productcatalogservice", "recommendationservice", "adservice", "currencyservice", "emailservice", "frontend", "paymentservice", "checkoutservice"], "n_scored": 40, "n_rows": 5, "seconds": 110.56}
+{"id": "cartservice_loss_2", "service": "cartservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "cartservice_loss_3", "service": "cartservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "cartservice_loss_4", "service": "cartservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "cartservice_loss_5", "service": "cartservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "cartservice_mem_1", "service": "cartservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "cartservice_mem_2", "service": "cartservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "cartservice_mem_3", "service": "cartservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "cartservice_mem_4", "service": "cartservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "cartservice_mem_5", "service": "cartservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "checkoutservice_cpu_1", "service": "checkoutservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "checkoutservice_cpu_2", "service": "checkoutservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "checkoutservice_cpu_3", "service": "checkoutservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "checkoutservice_cpu_4", "service": "checkoutservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "checkoutservice_cpu_5", "service": "checkoutservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "checkoutservice_delay_1", "service": "checkoutservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "checkoutservice_delay_2", "service": "checkoutservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "checkoutservice_delay_3", "service": "checkoutservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "checkoutservice_delay_4", "service": "checkoutservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "checkoutservice_delay_5", "service": "checkoutservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "checkoutservice_disk_1", "service": "checkoutservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "checkoutservice_disk_2", "service": "checkoutservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "checkoutservice_disk_3", "service": "checkoutservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "checkoutservice_disk_4", "service": "checkoutservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "checkoutservice_disk_5", "service": "checkoutservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "checkoutservice_loss_1", "service": "checkoutservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "checkoutservice_loss_2", "service": "checkoutservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "checkoutservice_loss_3", "service": "checkoutservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "checkoutservice_loss_4", "service": "checkoutservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "checkoutservice_loss_5", "service": "checkoutservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "checkoutservice_mem_1", "service": "checkoutservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "checkoutservice_mem_2", "service": "checkoutservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "checkoutservice_mem_3", "service": "checkoutservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "checkoutservice_mem_4", "service": "checkoutservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "checkoutservice_mem_5", "service": "checkoutservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "currencyservice_cpu_1", "service": "currencyservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "currencyservice_cpu_2", "service": "currencyservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "currencyservice_cpu_3", "service": "currencyservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "currencyservice_cpu_4", "service": "currencyservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "currencyservice_cpu_5", "service": "currencyservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "currencyservice_delay_1", "service": "currencyservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "currencyservice_delay_2", "service": "currencyservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "currencyservice_delay_3", "service": "currencyservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "currencyservice_delay_4", "service": "currencyservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "currencyservice_delay_5", "service": "currencyservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "currencyservice_disk_1", "service": "currencyservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "currencyservice_disk_2", "service": "currencyservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "currencyservice_disk_3", "service": "currencyservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "currencyservice_disk_4", "service": "currencyservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "currencyservice_disk_5", "service": "currencyservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "currencyservice_loss_1", "service": "currencyservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "currencyservice_loss_2", "service": "currencyservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "currencyservice_loss_3", "service": "currencyservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "currencyservice_loss_4", "service": "currencyservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "currencyservice_loss_5", "service": "currencyservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "currencyservice_mem_1", "service": "currencyservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "currencyservice_mem_2", "service": "currencyservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "currencyservice_mem_3", "service": "currencyservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "currencyservice_mem_4", "service": "currencyservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "currencyservice_mem_5", "service": "currencyservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "productcatalogservice_cpu_1", "service": "productcatalogservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "productcatalogservice_cpu_2", "service": "productcatalogservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "productcatalogservice_cpu_3", "service": "productcatalogservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "productcatalogservice_cpu_4", "service": "productcatalogservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "productcatalogservice_cpu_5", "service": "productcatalogservice", "fault": "cpu", "status": "not_run_budget"}
+{"id": "productcatalogservice_delay_1", "service": "productcatalogservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "productcatalogservice_delay_2", "service": "productcatalogservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "productcatalogservice_delay_3", "service": "productcatalogservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "productcatalogservice_delay_4", "service": "productcatalogservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "productcatalogservice_delay_5", "service": "productcatalogservice", "fault": "delay", "status": "not_run_budget"}
+{"id": "productcatalogservice_disk_1", "service": "productcatalogservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "productcatalogservice_disk_2", "service": "productcatalogservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "productcatalogservice_disk_3", "service": "productcatalogservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "productcatalogservice_disk_4", "service": "productcatalogservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "productcatalogservice_disk_5", "service": "productcatalogservice", "fault": "disk", "status": "not_run_budget"}
+{"id": "productcatalogservice_loss_1", "service": "productcatalogservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "productcatalogservice_loss_2", "service": "productcatalogservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "productcatalogservice_loss_3", "service": "productcatalogservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "productcatalogservice_loss_4", "service": "productcatalogservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "productcatalogservice_loss_5", "service": "productcatalogservice", "fault": "loss", "status": "not_run_budget"}
+{"id": "productcatalogservice_mem_1", "service": "productcatalogservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "productcatalogservice_mem_2", "service": "productcatalogservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "productcatalogservice_mem_3", "service": "productcatalogservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "productcatalogservice_mem_4", "service": "productcatalogservice", "fault": "mem", "status": "not_run_budget"}
+{"id": "productcatalogservice_mem_5", "service": "productcatalogservice", "fault": "mem", "status": "not_run_budget"}

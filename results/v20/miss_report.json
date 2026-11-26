@@ -1,0 +1,355 @@
+{
+ "hai": {
+  "10": {
+   "n": 36,
+   "misses": 3,
+   "before": 0,
+   "symptom": 3,
+   "missing": 0,
+   "repaired_model": {
+    "before": 0,
+    "symptom": 3,
+    "missing": 0
+   },
+   "repaired_rule": {
+    "before": 0,
+    "symptom": 3,
+    "missing": 0
+   },
+   "cov": 0.9166666666666666,
+   "cov_model": 1.0,
+   "cov_rule": 1.0,
+   "pre_fail_among_covered": 0.06060606060606061,
+   "corr_median_miss": 0.009669011793337429,
+   "offenders": [
+    "P2_SIT01",
+    "P3_LT01"
+   ]
+  },
+  "30": {
+   "n": 33,
+   "misses": 3,
+   "before": 0,
+   "symptom": 3,
+   "missing": 0,
+   "repaired_model": {
+    "before": 0,
+    "symptom": 1,
+    "missing": 0
+   },
+   "repaired_rule": {
+    "before": 0,
+    "symptom": 3,
+    "missing": 0
+   },
+   "cov": 0.9090909090909091,
+   "cov_model": 0.9393939393939394,
+   "cov_rule": 1.0,
+   "pre_fail_among_covered": 0.03333333333333333,
+   "corr_median_miss": 0.009669011793337429,
+   "offenders": [
+    "P2_SIT01"
+   ]
+  },
+  "60": {
+   "n": 28,
+   "misses": 4,
+   "before": 0,
+   "symptom": 4,
+   "missing": 0,
+   "repaired_model": {
+    "before": 0,
+    "symptom": 2,
+    "missing": 0
+   },
+   "repaired_rule": {
+    "before": 0,
+    "symptom": 4,
+    "missing": 0
+   },
+   "cov": 0.8571428571428571,
+   "cov_model": 0.9285714285714286,
+   "cov_rule": 1.0,
+   "pre_fail_among_covered": 0.041666666666666664,
+   "corr_median_miss": 0.009669011793337429,
+   "offenders": [
+    "P1_B4022",
+    "P2_SIT01"
+   ]
+  }
+ },
+ "swat": {
+  "10": {
+   "n": 27,
+   "misses": 8,
+   "before": 2,
+   "symptom": 5,
+   "missing": 1,
+   "repaired_model": {
+    "before": 0,
+    "symptom": 0,
+    "missing": 1
+   },
+   "repaired_rule": {
+    "before": 1,
+    "symptom": 3,
+    "missing": 1
+   },
+   "cov": 0.7037037037037037,
+   "cov_model": 0.7407407407407407,
+   "cov_rule": 0.8888888888888888,
+   "pre_fail_among_covered": 0.10526315789473684,
+   "corr_median_miss": 0.006848657454990182,
+   "offenders": [
+    "FIT301",
+    "FIT502",
+    "FIT601",
+    "MV303",
+    "MV304",
+    "PIT503"
+   ]
+  },
+  "30": {
+   "n": 27,
+   "misses": 3,
+   "before": 1,
+   "symptom": 2,
+   "missing": 0,
+   "repaired_model": {
+    "before": 0,
+    "symptom": 0,
+    "missing": 0
+   },
+   "repaired_rule": {
+    "before": 1,
+    "symptom": 1,
+    "missing": 0
+   },
+   "cov": 0.8888888888888888,
+   "cov_model": 0.8888888888888888,
+   "cov_rule": 0.9629629629629629,
+   "pre_fail_among_covered": 0.041666666666666664,
+   "corr_median_miss": 0.007758801812350282,
+   "offenders": [
+    "AIT503",
+    "FIT502",
+    "PIT503"
+   ]
+  },
+  "60": {
+   "n": 27,
+   "misses": 7,
+   "before": 2,
+   "symptom": 3,
+   "missing": 2,
+   "repaired_model": {
+    "before": 0,
+    "symptom": 1,
+    "missing": 0
+   },
+   "repaired_rule": {
+    "before": 1,
+    "symptom": 2,
+    "missing": 1
+   },
+   "cov": 0.7407407407407407,
+   "cov_model": 0.7777777777777778,
+   "cov_rule": 0.8888888888888888,
+   "pre_fail_among_covered": 0.1,
+   "corr_median_miss": 0.0040182473233311995,
+   "offenders": [
+    "AIT504",
+    "DPIT301",
+    "FIT301",
+    "FIT401",
+    "P501",
+    "PIT501"
+   ]
+  }
+ },
+ "wadi": {
+  "10": {
+   "n": 11,
+   "misses": 3,
+   "before": 0,
+   "symptom": 2,
+   "missing": 1,
+   "repaired_model": {
+    "before": 0,
+    "symptom": 0,
+    "missing": 1
+   },
+   "repaired_rule": {
+    "before": 0,
+    "symptom": 1,
+    "missing": 1
+   },
+   "cov": 0.7272727272727273,
+   "cov_model": 0.8181818181818182,
+   "cov_rule": 0.9090909090909091,
+   "pre_fail_among_covered": 0.0,
+   "corr_median_miss": 0.02460202932787918,
+   "offenders": [
+    "2B_AIT_004_PV",
+    "2_FIT_001_PV"
+   ]
+  },
+  "30": {
+   "n": 11,
+   "misses": 1,
+   "before": 1,
+   "symptom": 0,
+   "missing": 0,
+   "repaired_model": {
+    "before": 1,
+    "symptom": 0,
+    "missing": 0
+   },
+   "repaired_rule": {
+    "before": 1,
+    "symptom": 0,
+    "missing": 0
+   },
+   "cov": 0.9090909090909091,
+   "cov_model": 1.0,
+   "cov_rule": 1.0,
+   "pre_fail_among_covered": 0.2,
+   "corr_median_miss": 0.13435856030627338,
+   "offenders": [
+    "2_MCV_401_CO"
+   ]
+  },
+  "60": {
+   "n": 11,
+   "misses": 2,
+   "before": 1,
+   "symptom": 1,
+   "missing": 0,
+   "repaired_model": {
+    "before": 1,
+    "symptom": 0,
+    "missing": 0
+   },
+   "repaired_rule": {
+    "before": 1,
+    "symptom": 0,
+    "missing": 0
+   },
+   "cov": 0.8181818181818182,
+   "cov_model": 0.9090909090909091,
+   "cov_rule": 0.9090909090909091,
+   "pre_fail_among_covered": 0.2222222222222222,
+   "corr_median_miss": 0.1661876241318066,
+   "offenders": [
+    "2_FIT_001_PV",
+    "2_MCV_401_CO"
+   ]
+  }
+ },
+ "re1ob": {
+  "10": {
+   "n": 125,
+   "misses": 9,
+   "before": 4,
+   "symptom": 0,
+   "missing": 5,
+   "repaired_model": {
+    "before": 0,
+    "symptom": 0,
+    "missing": 4
+   },
+   "repaired_rule": {
+    "before": 3,
+    "symptom": 0,
+    "missing": 4
+   },
+   "cov": 0.928,
+   "cov_model": 0.96,
+   "cov_rule": 0.984,
+   "pre_fail_among_covered": 0.08620689655172414,
+   "corr_median_miss": 0.0313644256164971,
+   "offenders": [
+    "adservice_mem",
+    "cartservice_cpu",
+    "frontend_cpu",
+    "paymentservice_cpu",
+    "paymentservice_latency",
+    "recommendationservice_cpu",
+    "recommendationservice_latency",
+    "shippingservice_cpu"
+   ],
+   "M_within": 0.928,
+   "M_names": 0.04
+  },
+  "30": {
+   "n": 125,
+   "misses": 11,
+   "before": 6,
+   "symptom": 1,
+   "missing": 4,
+   "repaired_model": {
+    "before": 0,
+    "symptom": 0,
+    "missing": 1
+   },
+   "repaired_rule": {
+    "before": 3,
+    "symptom": 0,
+    "missing": 4
+   },
+   "cov": 0.912,
+   "cov_model": 0.92,
+   "cov_rule": 0.968,
+   "pre_fail_among_covered": 0.03508771929824561,
+   "corr_median_miss": 0.022160968854844535,
+   "offenders": [
+    "adservice_mem",
+    "cartservice_mem",
+    "checkoutservice_latency",
+    "frontend_cpu",
+    "paymentservice_latency",
+    "recommendationservice_latency",
+    "shippingservice_cpu"
+   ],
+   "M_within": 0.92,
+   "M_names": 0.416
+  },
+  "60": {
+   "n": 125,
+   "misses": 33,
+   "before": 8,
+   "symptom": 1,
+   "missing": 24,
+   "repaired_model": {
+    "before": 1,
+    "symptom": 0,
+    "missing": 7
+   },
+   "repaired_rule": {
+    "before": 5,
+    "symptom": 0,
+    "missing": 19
+   },
+   "cov": 0.736,
+   "cov_model": 0.8,
+   "cov_rule": 0.928,
+   "pre_fail_among_covered": 0.11956521739130435,
+   "corr_median_miss": 0.011083754923258317,
+   "offenders": [
+    "adservice_mem",
+    "cartservice_cpu",
+    "cartservice_latency",
+    "checkoutservice_cpu",
+    "checkoutservice_latency",
+    "currencyservice_latency",
+    "emailservice_mem",
+    "frontend_cpu",
+    "paymentservice_latency",
+    "paymentservice_mem",
+    "recommendationservice_latency"
+   ],
+   "M_within": 0.744,
+   "M_names": 0.648
+  }
+ }
+}

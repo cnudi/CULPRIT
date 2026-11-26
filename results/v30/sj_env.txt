@@ -1,0 +1,21 @@
+cffi==2.1.1
+clarabel==0.11.1
+cvxpy==1.4.4
+cyclic-root-cause-analysis @ git+https://github.com/DanielaSchkoda/CyclicRCA@1fec23c248a2e5c52a53158f1aca8ed0c0654f46
+ecos==2.0.14
+Jinja2==3.1.6
+joblib==1.4.2
+MarkupSafe==3.0.4
+numpy==1.26.4
+osqp==1.1.3
+packaging==26.4
+pandas==2.2.3
+pybind11==3.1.0
+pycparser==3.12
+python-dateutil==4.0.0
+pytz==2026.6
+scikit-learn==1.6.1
+scipy==1.17.1
+scs==3.3.2
+threadpoolctl==3.8.0
+tzdata==2026.6

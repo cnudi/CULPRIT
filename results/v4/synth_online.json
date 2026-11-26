@@ -1,0 +1,44 @@
+[
+ {
+  "noise": "Gaussian",
+  "gauss_bets": {
+   "miss": 0.082,
+   "size20": 2.502,
+   "sizeH": 2.016
+  },
+  "block_bets": {
+   "miss": 0.022,
+   "size20": 3.14,
+   "sizeH": 2.366
+  },
+  "n": 500
+ },
+ {
+  "noise": "t(3)",
+  "gauss_bets": {
+   "miss": 0.044,
+   "size20": 4.908,
+   "sizeH": 3.824
+  },
+  "block_bets": {
+   "miss": 0.02,
+   "size20": 7.764,
+   "sizeH": 4.472
+  },
+  "n": 500
+ },
+ {
+  "noise": "AR(0.5)",
+  "gauss_bets": {
+   "miss": 0.306,
+   "size20": 2.25,
+   "sizeH": 1.682
+  },
+  "block_bets": {
+   "miss": 0.056,
+   "size20": 3.364,
+   "sizeH": 2.448
+  },
+  "n": 500
+ }
+]

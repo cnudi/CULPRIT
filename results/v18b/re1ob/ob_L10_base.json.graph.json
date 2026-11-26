@@ -1,0 +1,22 @@
+{
+ "graph": "base",
+ "proposals": [],
+ "kept": [],
+ "n_edges": 34,
+ "units": [
+  "adservice",
+  "cartservice",
+  "checkoutservice",
+  "currencyservice",
+  "emailservice",
+  "frontend",
+  "main",
+  "paymentservice",
+  "productcatalogservice",
+  "recommendationservice",
+  "redis",
+  "shippingservice"
+ ],
+ "n_points": 34,
+ "spec_report": {}
+}
