@@ -1,2 +1,2 @@
 # CULPRIT
-Conformal prediction sets for root cause localization in microservices and industrial plants
+Conformal Prediction Sets for Root Cause Localization on System Graphs
